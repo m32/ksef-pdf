@@ -1,7 +1,7 @@
 #!/bin/bash
 #set -x
 
-exe=sea/exe/ksef-pdf-1.1.40
+exe=sea/exe/ksef-pdf-1.1.46
 
 $exe \
 -t invoice \
