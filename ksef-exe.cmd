@@ -1,5 +1,5 @@
 @echo off
-set exe=.\ksef-pdf-1.1.36.exe
+set exe=.\ksef-pdf-1.1.54.exe
 
 %exe% ^
 -t invoice ^

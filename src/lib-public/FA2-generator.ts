@@ -21,12 +21,14 @@ import { generateWatermark } from '@shared/consts/watermark';
 import { TRodzajFaktury } from '@shared/consts/FA.const';
 import { Position } from '@shared/enums/common.enum';
 import i18n from 'i18next';
+import { generateInfo } from '@shared/utils/generate-info';
 
 export function generateFA2(invoice: Faktura, additionalData: AdditionalDataTypes): TDocumentDefinitions {
   const isKOR_RABAT: boolean =
     invoice.Fa?.RodzajFaktury?._text == TRodzajFaktury.KOR && hasValue(invoice.Fa?.OkresFaKorygowanej);
   const rabatOrRowsInvoice: Content = isKOR_RABAT ? generateRabat(invoice.Fa!) : generateWiersze(invoice.Fa!);
   const docDefinition: TDocumentDefinitions = {
+    info: generateInfo(additionalData?.creator),
     ...generateWatermark(additionalData?.watermark),
     content: [
       ...generateNaglowek(invoice.Fa, additionalData),

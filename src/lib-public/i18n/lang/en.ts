@@ -367,6 +367,8 @@ export const en: TranslationKey<typeof pl> = {
       vatGroupMemberRecipient: 'ExampleText',
     },
   },
+  noData: 'ExampleText',
+  generatorName: 'ExampleText',
   invoice: {
     additionalInformation: {
       additionalDescription: 'ExampleText',
@@ -633,6 +635,9 @@ export const en: TranslationKey<typeof pl> = {
       paymentMethod2: 'ExampleText',
       paymentMethod3: 'ExampleText',
       transfer: 'ExampleText',
+      quantity: 'ExampleText',
+      unit: 'ExampleText',
+      initEvent: 'ExampleText',
     },
     qr1: {
       description: 'ExampleText',
